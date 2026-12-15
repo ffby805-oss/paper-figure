@@ -1,0 +1,22 @@
+% Copy the PDFs into gallery/ beside the main manuscript.
+% Include \usepackage{graphicx} in the preamble. These are synthetic examples.
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{gallery/motivation.pdf}
+  \caption{Both toy classifiers correctly label eight of ten synthetic frames. Separating day and night reveals a difference in missed birds. Each block represents one frame, and a dark block denotes a correct prediction.}
+  \label{fig:toy-motivation}
+\end{figure}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{gallery/method.pdf}
+  \caption{Both classifiers receive the same ten frames. The dashed arrow sends reference labels and lighting metadata to the evaluator. The predictions are illustrative and no trained models were run.}
+  \label{fig:toy-method}
+\end{figure*}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{gallery/case.pdf}
+  \caption{An illustrated night frame from the synthetic dataset. Model A misses the bird and Model B agrees with the reference label.}
+  \label{fig:toy-case}
+\end{figure}

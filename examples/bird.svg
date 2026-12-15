@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <title>A bird on a branch at night</title>
+  <rect x="2" y="2" width="216" height="216" rx="21" fill="#183452"/>
+  <path d="M52 24C20 27 18 79 56 79C69 79 81 70 84 60C54 71 39 45 52 24Z" fill="#FFDB85"/>
+  <g stroke="#B2D6F5" stroke-width="2.4">
+    <path d="M144 21V33M138 27H150M183 67V79M177 73H189M33 111V119M29 115H37"/>
+  </g>
+  <g fill="#C4DDF8">
+    <circle cx="98" cy="45" r="2.5"/><circle cx="78" cy="103" r="2.5"/>
+    <circle cx="118" cy="22" r="1.8"/><circle cx="175" cy="37" r="2.2"/>
+    <circle cx="56" cy="138" r="1.8"/><circle cx="102" cy="80" r="1.8"/>
+  </g>
+  <path d="M13 188Q82 171 149 176L207 162" stroke="#8FADC2" stroke-width="8"/>
+  <path d="M57 180L26 153M161 173L178 153" stroke="#8FADC2" stroke-width="4"/>
+  <path d="M34 159Q12 160 14 139Q34 137 34 159ZM173 161Q161 134 193 131Q193 156 173 161Z" fill="#70C3B5"/>
+  <path d="M105 155L110 174M125 155L130 174" stroke="#FFBC64" stroke-width="5"/>
+  <path d="M57 162L85 135L89 151L60 169Z" fill="#408986" stroke="#142E46" stroke-width="3"/>
+  <path d="M69 147Q94 123 104 94C109 67 149 63 157 88C166 113 149 152 124 160Q95 169 69 147Z" fill="#8DDBCC" stroke="#142E46" stroke-width="3"/>
+  <path d="M146 113Q157 136 132 155Q122 163 108 161Q133 146 128 117Z" fill="#F2F1DD"/>
+  <path d="M83 141Q100 101 125 117Q135 142 83 141Z" fill="#348584" stroke="#216066" stroke-width="2.5"/>
+  <path d="M155 90L177 99L156 107Z" fill="#FFBD63" stroke="#142E46" stroke-width="2.5"/>
+  <circle cx="139" cy="92" r="6.7" fill="#112C47"/><circle cx="141" cy="90" r="2" fill="#FFFFFF"/>
+</svg>

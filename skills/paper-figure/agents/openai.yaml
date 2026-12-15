@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Figure"
+  short_description: "Plan, review and draw editable academic figures"
+  default_prompt: "Use $paper-figure to design an academic illustration from my manuscript."
